@@ -1,58 +1,71 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Flavea Verona | Beranda</title>
-  <link rel="icon" href="img/foto-profil.png">
+  <title>Flavea Verona Al Husein | Beranda</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/foto-profil.png">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script src="js/latihan.js" defer></script>
 </head>
 
 <body>
   <header>
     <div class="container navbar">
-      <h1>Flavea Verona</h1>
+      <h1>Flavea Verona Al Husein</h1>
       <nav class="menu-laptop">
         <ul>
           <li><a href="index.html">Beranda</a></li>
           <li><a href="proyek.html">Proyek</a></li>
           <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="kalkulator.html">Kalkulator</a></li>
         </ul>
       </nav>
-      <button type="button" id="tombol-tema" class="tombol-tema">Mode Gelap</button>
+      <!-- Tantangan: menu ponsel yang bisa dibuka-tutup -->
+      <details class="menu-ponsel">
+        <summary>Menu</summary>
+        <nav>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="proyek.html">Proyek</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="kalkulator.html">Kalkulator</a></li>
+          </ul>
+        </nav>
+      </details>
+       <button type="button" id="tombol-tema" class="tombol-tema">Mode Gelap</button>
     </div>
   </header>
 
   <main>
     <div class="container">
       <section class="hero">
-        <img src="img/proyek-fotoprofile.jpeg" alt="Foto profil Flavea Verona" width="200" height="200">
+        <img src="img/proyek-fotoprofile.jpeg" alt="Foto profil Flavea Verona Al Husein" width="180">
         <div>
-          <h2>Halo, saya Flavea!</h2>
+          <h2>Halo, saya Flavea Verona Al Husein!</h2>
           <p>Siswa kelas X SMK, calon Junior Web Developer di Kelas Industri UBIG.</p>
-          <a class="tombol" href="proyek.html">Lihat Proyek Saya</a>
+          <a href="proyek.html" class="tombol">Lihat Proyek Saya</a>
         </div>
       </section>
 
       <section class="kartu">
         <h2>Tentang Saya</h2>
-        <p>Saya senang mencoba hal baru di dunia teknologi. Saya ingin bisa membuat website yang bermanfaat untuk
-          sekolah dan UMKM di sekitar rumah.</p>
-      </section>
+        <p>Saya tinggal di Blitar dan senang mencoba hal baru di dunia teknologi. Saya ingin bisa membuat website yang
+          bermanfaat untuk sekolah dan UMKM di sekitar rumah.</p>
+      </section>        
 
       <div class="daftar-kartu">
         <section class="kartu">
           <h2>Hobi</h2>
           <ul>
-            <li>Berlari</li>
-            <li>Memasak</li>
-            <li>Bernyanyi</li>
+            <li>Mendengarkan musik</li>
+            <li>Membaca buku</li>
+            <li>Menulis</li>
           </ul>
         </section>
 
@@ -62,58 +75,56 @@
           <ol>
             <li>Menuntaskan Kelas Industri UBIG sampai Semester 4</li>
             <li>Magang di perusahaan teknologi</li>
-            <li>Bekerja sebagai Web Developer</li>
+            <li>Bekerja sesuai dengan jurusan yang dipilih</li>
           </ol>
         </section>
-
         <section class="kartu">
           <h2>Keahlian</h2>
           <ul id="daftar-skill"></ul>
           <p id="jumlah-skill"></p>
         </section>
-      </div>
 
-      <section class="kartu">
-        <h2>Jadwal Belajar</h2>
-        <table>
-          <caption>Jadwal belajar mandiri setiap minggu</caption>
-          <thead>
-            <tr>
-              <th>Hari</th>
-              <th>Waktu</th>
-              <th>Kegiatan</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Senin</td>
-              <td>19.00 - 20.00</td>
-              <td>Membaca ulang modul</td>
-            </tr>
-            <tr>
-              <td>Rabu</td>
-              <td>19.00 - 20.00</td>
-              <td>Mengerjakan latihan</td>
-            </tr>
-            <tr>
-              <td>Jumat</td>
-              <td>19.00 - 20.30</td>
-              <td>Mengerjakan tugas dan laporan</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-    </div>
+        <section class="kartu">
+          <h2>Jadwal Belajar</h2>
+          <table>
+            <caption>Jadwal belajar mandiri setiap minggu</caption>
+            <thead>
+              <tr>
+                <th>Hari</th>
+                <th>Waktu</th>
+                <th>Kegiatan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Senin</td>
+                <td>19.00 - 20.00</td>
+                <td>Membaca/mengerjakan MAPEL apapun </td>
+              </tr>
+              <tr>
+                <td>Rabu</td>
+                <td>19.00 - 21.00</td>
+                <td>merangkum materi</td>
+              </tr>
+              <tr>
+                <td>Jumat</td>
+                <td>19.30 - 20.30</td>
+                <td>mengerjakan tugas praktik</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
   </main>
 
+
   <footer>
-    <footer>
-      <p>Kontak: <a href="mailto:flaveav@gmail.com">flaveav@gmail.com</a> |
-        <a href="https://github.com/" target="_blank">GitHub</a> |
-        <a href="https://www.youtube.com/@stoberryy00" target="_blank">YouTube</a>
-      </p>
-      <p>&copy; 2026 Flavea Verona Al Husein. Dibuat di Kelas Industri UBIG.</p>
-    </footer>
+    <p>Kontak: <a href="mailto:flavearpl@gmail.com">flavearpl@gmail.com</a> |
+      <a href="https://github.com/" target="_blank">GitHub</a> |
+      <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+    </p>
+    <p>&copy; 2026 Flavea Verona Al Husein. Dibuat di Kelas Industri UBIG.</p>
+  </footer>
 </body>
 
 </html>
